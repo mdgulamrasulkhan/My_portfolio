@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import React from "react";
-import p from "../assets/p.jpg";
+import p from "../assets/p.jpeg";
 export default function About() {
   const stats = [
     { label: "Projects", value: "10+" },
